@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import GlobeScene from "./GlobeScene";
+import MapView from "./MapView";
 import "./App.css";
 
 function App() {
@@ -144,7 +144,7 @@ function App() {
           )}
         </div>
       </div>
-      <GlobeScene lat={coords.lat} lng={coords.lng} />
+      <MapView lat={coords.lat} lng={coords.lng} />
     </div>
   );
 }
