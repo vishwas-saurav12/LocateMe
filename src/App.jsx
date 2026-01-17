@@ -94,7 +94,7 @@ function App() {
   return (
     <div className="app-root">
       <div className="controls">
-        <h1>LatLong Mapper</h1>
+        <h1>LocateMe</h1>
         <form onSubmit={handleSubmit}>
           <div className="input-group">
             <label htmlFor="latitude">Latitude (-90 to 90)</label>
